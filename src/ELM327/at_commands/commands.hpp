@@ -51,8 +51,10 @@ class at {
     void ATat1(const std::string_view cmd);
     void ATEx(const std::string_view cmd);
     void ATMA(const std::string_view cmd);
+    void ATCRA(const std::string_view cmd);
     void ATMx(const std::string_view cmd);
     void ATLx(const std::string_view cmd);
+    void ATCPx(const std::string_view cmd);
     void ATSH(const std::string_view cmd);
     void ATSTx(const std::string_view cmd);
     void ATSx(const std::string_view cmd);
@@ -60,6 +62,8 @@ class at {
     void ATSPx(const std::string_view cmd);
     void ATATx(const std::string_view cmd);
     void ATDP(const std::string_view cmd);
+    void ATVx(const std::string_view cmd);
+    void ATAR(const std::string_view cmd);
     void ATPC();
     void ATDESC();
     void ATRV();
