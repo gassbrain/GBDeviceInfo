@@ -23,10 +23,6 @@ extern "C" {
 }
 #include "fmt.hpp"
 
-struct _http_connection;
-typedef _http_connection* http_connection;
-typedef _http_connection* http_write_handle;
-
 namespace piccante::httpd::api::about {
 bool get(http_connection conn, [[maybe_unused]] std::string_view url) {
     const auto version_string = fmt::sprintf(
