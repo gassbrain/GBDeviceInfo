@@ -17,12 +17,14 @@
  */
 #pragma once
 #include <cstdint>
+#include "led/led.hpp"
 
 namespace piccante::sys::settings {
 #pragma pack(push, 1)
 struct system_settings {
     bool echo;
     uint8_t log_level;
+    led::Mode led_mode;
     // bool wifi_enabled;
     // bool bt_enabled; ...
 };
